@@ -10,22 +10,17 @@
     "prop-types": "^15.8.1",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-scripts": "5.0.1",
     "sass": "^1.51.0",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
     "lint": "eslint .eslintrc.js ./src",
     "format": "prettier ./src --write"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
   },
   "browserslist": {
     "production": [
@@ -40,6 +35,7 @@
     ]
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^8.14.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^8.5.0",
@@ -47,24 +43,15 @@
     "eslint-plugin-jsx-a11y": "^6.5.1",
     "eslint-plugin-react": "^7.29.4",
     "eslint-plugin-react-hooks": "^4.5.0",
-    "prettier": "^2.6.2"
+    "jsdom": "^31.3.0",
+    "prettier": "^2.6.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "overrides": {
-    "@tootallnate/once": "^2.0.1",
-    "css-what": "^8.1.0",
-    "nth-check": "^2.1.1",
-    "postcss": "^8.5.35",
-    "serialize-javascript": "^7.0.3",
-    "underscore": "^1.13.8",
-    "uuid": "^11.1.1"
+    "postcss": "^8.5.35"
   },
   "resolutions": {
-    "@tootallnate/once": "^2.0.1",
-    "css-what": "^8.1.0",
-    "nth-check": "^2.1.1",
-    "postcss": "^8.5.35",
-    "serialize-javascript": "^7.0.3",
-    "underscore": "^1.13.8",
-    "uuid": "^11.1.1"
+    "postcss": "^8.5.35"
   }
 }
